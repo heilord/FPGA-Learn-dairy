@@ -66,10 +66,10 @@
 ```
 
 ### 已完成
-- （暂无，开始学吧！）
+    quartus 2的安装
 
 ### 正在学
-- （等待你的第一次提交）
+-   仿真软件modlesim的安装
 
 ### 计划学
 - LED 流水灯（第一个实验！）
@@ -82,7 +82,7 @@
 
 | 项目 | 说明 | 状态 |
 |------|------|------|
-| [01-led-flowing](projects/01-led-flowing/) | LED 流水灯工程 | 📦 已创建 |
+| [01-led-flowing](projects/01-led-flowing/) | LED 流水灯工程 |
 
 每个项目包含：
 - `rtl/` — Verilog 源文件
@@ -92,50 +92,11 @@
 
 ---
 
-## 📝 笔记模板
-
-每篇文章建议按以下格式写：
-
-```markdown
-# 标题
-
-## 📌 今天学了什么
-（用自己的话概括）
-
-## 🧠 我的理解
-（用自己语言解释概念）
-
-## 📝 笔记要点
-- ...
-
-## 🔧 代码实现
-（贴代码 + 注释）
-
-## ⚠️ 踩坑记录
-（遇到的问题和解决方法）
-
-## 💡 心得体会
-（感悟和思考）
-```
 
 ---
 
-## 🚀 Git 工作流（如何上传）
+## 🚀 Git 工作流
 
-### 第一次上传到 GitHub
-
-```bash
-# 1. 在 GitHub 上新建一个仓库（不要勾选 README/LICENSE）
-#    仓库名建议：fpga-learning-notes
-
-# 2. 在本地初始化并推送
-git init
-git add .
-git commit -m "🎉 初始化：搭建 FPGA 学习笔记骨架"
-git branch -M main
-git remote add origin https://github.com/你的用户名/fpga-learning-notes.git
-git push -u origin main
-```
 
 ### 每次学完新内容后提交
 
