@@ -1,0 +1,61 @@
+# Quartus II 生成文件
+*.qws
+*.qdf
+*.done
+*.summary
+*.rpt
+*.msg
+*.chg
+*.htm
+*.eqn
+*.pin
+*.sld
+*.smsg
+*.jdi
+*.hif
+*.sof
+*.pof
+*.jic
+*.jam
+*.jbc
+*.elf
+*.hex
+
+# Quartus 数据库目录
+db/
+incremental_db/
+output_files/
+
+# ModelSim 仿真文件
+*.vstf
+*.wlf
+*.vcd
+*.vcd.idx
+*.mpf
+*.srec
+*.nav
+*.psm
+transcript*
+vsim.wlf
+work/
+modelsim.ini
+
+# 操作系统文件
+Thumbs.db
+*.DS_Store
+Desktop.ini
+
+# IDE/编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node / Python (如果有)
+node_modules/
+__pycache__/
+*.pyc
+
+# 日志
+*.log
