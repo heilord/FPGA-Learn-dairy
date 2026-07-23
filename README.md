@@ -29,9 +29,9 @@
 
 | 章节 | 状态 | 说明 |
 |------|------|------|
-| [01. FPGA 认知入门](docs/01-fpga-basics/) | ⏳ 待开始 | 什么是 FPGA、内部架构、开发流程 |
+| [01. FPGA 认知入门](docs/01-fpga-basics/) | 已开始 | 什么是 FPGA、内部架构、开发流程 |
 | [02. Verilog 语法基础](docs/02-verilog-basics/) | ⏳ 待开始 | module、组合逻辑、时序逻辑、状态机 |
-| [03. 开发工具](docs/03-tools/) | ⏳ 待开始 | Quartus 安装、编译下载、ModelSim 仿真 |
+| [03. 开发工具](docs/03-tools/) | 已开始 | Quartus 安装、编译下载、ModelSim 仿真 |
 
 ### 🧪 实验篇
 
